@@ -1,6 +1,6 @@
-# Gato
+# El Gato
 
-Sito compilato di Gato: cibo, medicine e attività dei propri gatti.
+Sito compilato di El Gato: cibo, medicine e attività dei propri gatti.
 
 Si apre da https://davidelatorre004.github.io/gato-web/
 
